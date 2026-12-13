@@ -1,20 +1,15 @@
-# AI Studio Challenge Project Title
-
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
+# Predicting Heart Disease Risk from Health Survey Indicators
 
 ---
 
 ### 👥 **Team Members**
 
-**Example:**
-
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Taylor Nguyen    | @taylornguyen | Data exploration, visualization, overall project coordination            |
-| Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Priya Mehta      | @pmehta       | Model selection, hyperparameter tuning, model training and optimization  |
-| Chris Park       | @chrispark    | Model evaluation, performance analysis, results interpretation           |
+| Sumehra Choudhury| @sumehra448   | Feature engineering, XG Boost model training, overall project coordination|
+| Divya Siddi      | @divyasiddi128-sketch| Data preprocessing, feature engineering, LightGBM model training  |
+| Kuldeep Sharma   | @pmehta       | Model selection, hyperparameter tuning, Logic Regression model training  |
+| Shithila Urshi   | @ushithila    | Model evaluation, performance analysis, KNN model training               |
 
 ---
 
@@ -110,12 +105,6 @@ This project is licensed under the MIT License.
 
 ---
 
-## 📄 **References** (Optional but encouraged)
+## 🙏 **Acknowledgements** 
 
-Cite relevant papers, articles, or resources that supported your project.
-
----
-
-## 🙏 **Acknowledgements** (Optional but encouraged)
-
-Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
+Thank you Joseph Chiasson, Swagath Babu, and BreakThroughTech who supported our project.
